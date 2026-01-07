@@ -523,7 +523,7 @@ const Index = () => {
             </div>
           </div>
           <div className="border-t border-background/20 mt-8 pt-8 text-center text-sm text-background/60">
-            <p>© 2025 Bronzeamento Artificial Centro de São Paulo - Todos os direitos reservados</p>
+            <p>© 2025 Bronzeamento Artificial Centro de São Paulo - Todos os direitos reservados. Site Desenvolvido por: <a href="https://ajudoseunegocio.com.br" target="_blank" rel="noopener noreferrer" className="underline hover:text-white transition-colors">ajudoseunegocio.com.br</a></p>
           </div>
         </div>
       </footer>
